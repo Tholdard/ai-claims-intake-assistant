@@ -1,0 +1,1 @@
+# Placeholder for future LLM prompts if you upgrade the project later.
